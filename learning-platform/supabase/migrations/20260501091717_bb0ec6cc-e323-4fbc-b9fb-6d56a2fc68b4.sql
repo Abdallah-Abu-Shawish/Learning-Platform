@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS quizzes_lesson_id_unique ON public.quizzes (lesson_id);
